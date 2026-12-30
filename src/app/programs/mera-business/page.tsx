@@ -152,7 +152,7 @@ export default function MeraBusinessPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
-              { end: 600, suffix: "+", label: "Women Trained" },
+              { end: 800, suffix: "+", label: "Women Trained" },
               { end: 300, suffix: "+", label: "Businesses Started" },
               { end: 18, suffix: "", label: "Cohorts Completed" },
               { end: 20, suffix: "k", prefix: "\u20B95-", label: "Avg Monthly Turnover" },
@@ -346,7 +346,7 @@ export default function MeraBusinessPage() {
               Since its launch in <span className="font-semibold text-foreground">June 2022</span>, the
               Mera Business program has completed{" "}
               <span className="font-semibold text-foreground">18 cohorts</span>,
-              transforming the lives of over 600 women across rural and
+              transforming the lives of over 800 women across rural and
               peri-urban areas through structured entrepreneurship training and
               sustained mentorship support.
             </p>

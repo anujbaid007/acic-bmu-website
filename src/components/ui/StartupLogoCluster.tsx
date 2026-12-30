@@ -4,26 +4,13 @@ import { useState, useEffect, useCallback, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import { GlowingEffect } from "@/components/ui/glowing-effect";
+import { portfolioStartups, earlierStartups } from "@/data/startups";
 
-const allLogos: { src: string; name: string; website: string; large?: boolean }[] = [
-  { src: "/images/startups/batx-energies.svg", name: "BatX Energies", website: "https://batxenergies.com/" },
-  { src: "/images/startups/agaamin-technologies-private-limited.png", name: "Agaamin", website: "https://www.agaamin.in/" },
-  { src: "/images/startups/vayuguard-climate-tech-private-limited.svg", name: "Vayuguard", website: "https://vayuguard.com/" },
-  { src: "/images/startups/femzo-india-private-limited.png", name: "Femzo India", website: "https://feryrides.co.in/" },
-  { src: "/images/startups/inconel-technologies-private-limited.png", name: "Inconel Tech", website: "https://inconel.tech/" },
-  { src: "/images/startups/itx-care-private-limited.png", name: "Dr At Home", website: "https://www.doctorathome.in/" },
-  { src: "/images/startups/kagaku-technology-private-limited.webp", name: "Kagaku Tech", website: "https://scitechindustries.com/" },
-  { src: "/images/startups/leap10x-training-private-limited.svg", name: "Leap10x", website: "https://www.leap10x.in/" },
-  { src: "/images/startups/emiant-innovations-private-limited.png", name: "Emiant", website: "https://www.emiant.in/" },
-  { src: "/images/startups/grepbio-datalab-private-limited.svg", name: "Grepbio", website: "https://grepbio.com/" },
-  { src: "/images/startups/fexo-genai-technologies-private-limited.png", name: "Fexo GenAI", website: "https://fexo.io/" },
-  { src: "/images/samridh/raptee-energy-private-limited.svg", name: "Raptee Energy", website: "https://www.rapteehv.com/" },
-  { src: "/images/samridh/torus-robotics-pvt-ltd.png", name: "TORUS Robotics", website: "https://www.third-derivative.org/portfolio/torus-robotics" },
-  { src: "/images/samridh/spaceman-craft-private-limited.png", name: "Spaceman Craft", website: "https://spacemancraft.in/", large: true },
-  { src: "/images/samridh/gadget-guruz.webp", name: "Gadget Guruz", website: "https://gadgetguruz.com/" },
-  { src: "/images/samridh/uneverse.webp", name: "Uneverse", website: "https://www.uneverse.co/" },
-  { src: "/images/samridh/blurgs-innovations-private-limited.avif", name: "Blurgs AI", website: "https://www.blurgs.com/" },
-];
+const allLogos = [...portfolioStartups, ...earlierStartups].flatMap((s) =>
+  s.logo && s.website
+    ? [{ src: s.logo, name: s.name.replace(" Pvt. Ltd.", ""), website: s.website }]
+    : []
+);
 
 const GRID_SIZE = 9;
 
@@ -159,9 +146,9 @@ export default function StartupLogoCluster() {
                       <Image
                         src={logo.src}
                         alt={logo.name}
-                        width={logo.large ? 180 : 100}
-                        height={logo.large ? 180 : 100}
-                        className={`object-contain ${logo.large ? "w-full h-full" : "w-auto h-auto max-w-[80%] max-h-[80%]"}`}
+                        width={180}
+                        height={180}
+                        className="object-contain w-auto h-auto max-w-[90%] max-h-[90%]"
                       />
                     </div>
                     <p className="relative z-10 text-xs font-semibold text-foreground/60 text-center leading-tight truncate w-full shrink-0">

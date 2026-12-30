@@ -26,6 +26,13 @@ const teamMembers = [
     imageClass: "",
   },
   {
+    name: "Ms Tanya Sachdeva",
+    role: "Manager, Incubation",
+    photo: "/images/team/tanya-sachdeva.webp",
+    linkedin: "https://www.linkedin.com/in/tanya-sachdeva-84a4b11a6",
+    imageClass: "",
+  },
+  {
     name: "Ms Divya Saini",
     role: "Manager, Incubation",
     photo: "/images/team/divya-saini.jpg",

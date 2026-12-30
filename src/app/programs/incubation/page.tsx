@@ -27,34 +27,39 @@ const supportAreas = [
 
 const investmentPrograms = [
   {
-    title: "Startup India Seed Fund Scheme (SISF)",
+    title: "Startup India Seed Fund Scheme (SISFS)",
     description:
-      "Supports early-stage startups with financial assistance to help them achieve proof of concept, prototype development, product trials, and market entry.",
-    highlights: [
-      "Upto \u20B920 lakhs grant",
-      "Upto \u20B950 lakhs convertible debt",
-      "\u20B95 Crore funds managed",
-      "20+ startups supported",
-      "10+ products commercialized",
+      "An initiative of the Department for Promotion of Industry and Internal Trade (DPIIT), SISFS provides early-stage startups with funding to validate ideas, develop prototypes, conduct product trials and enter the market.",
+    funding: [
+      { label: "Grant", text: "Up to \u20B920 lakh" },
+      { label: "Convertible debt / debt-linked funding", text: "Up to \u20B950 lakh" },
     ],
+    highlights: ["\u20B95 crore seed funds managed", "25 startups supported"],
+    link: "https://seedfund.startupindia.gov.in/",
     icon: Banknote,
   },
   {
     title: "MeitY Startup Hub (MSH) \u2014 GENESIS",
     description:
-      "Supports tech-driven startups through tiered funding and mentorship to take innovations from ideation to market scale.",
-    highlights: [
-      "EiR: \u20B910 lakhs",
-      "Pilot: \u20B940 lakhs",
-      "Investment: \u20B950 lakhs",
+      "GENESIS (Gen-Next Support for Innovative Startups) supports technology startups, particularly in Tier-II and Tier-III cities, through funding, mentorship, capacity building and industry connections.",
+    funding: [
+      { label: "Entrepreneur in Residence (EiR)", text: "Grant of up to \u20B910 lakh to validate their startup ideas" },
+      { label: "Pilot Funding Support", text: "Up to \u20B940 lakh for startups with validated ideas seeking to pilot their products" },
+      { label: "Investment Support", text: "Up to \u20B950 lakh with a 1:1 private sector matching funding contribution" },
     ],
+    highlights: ["8 EiRs / startups supported", "\u20B91+ crore deployed"],
+    link: "https://msh.meity.gov.in/schemes/genesis",
     icon: Rocket,
   },
   {
-    title: "SAMRIDH",
+    title: "MeitY Startup Hub (MSH) \u2014 SAMRIDH",
     description:
-      "Accelerating high-potential startups through catalytic funding, mentorship, and market access to help them scale and create lasting impact.",
-    highlights: ["Upto \u20B950 lakhs funding"],
+      "An initiative of MeitY, SAMRIDH accelerates technology-driven startups through funding and structured support to help them commercialise and scale their businesses.",
+    funding: [
+      { label: "Investment Support", text: "Up to \u20B940 lakh with a 1:1 private sector matching funding contribution" },
+    ],
+    highlights: ["6 startups funded", "\u20B91.5+ crore deployed"],
+    link: "https://msh.meity.gov.in/schemes/samridh",
     icon: TrendingUp,
   },
 ];
@@ -69,7 +74,7 @@ const corporatePrograms = [
   {
     title: "Bosch Sustainable Mobility",
     description:
-      "Collaboration with Bosch India Foundation to support innovations in sustainable and inclusive mobility, road safety, and green transportation.",
+      "Collaboration with BOSCH Limited to support innovations in sustainable and inclusive mobility, road safety, and green transportation.",
     icon: Target,
   },
 ];
@@ -148,9 +153,9 @@ export default function IncubationPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              { end: 110, suffix: "+", label: "Startups Supported" },
-              { end: 110, suffix: " Cr+", prefix: "\u20B9", label: "Fund Raised" },
-              { end: 850, suffix: " Cr+", prefix: "\u20B9", label: "Combined Valuation" },
+              { end: 135, suffix: "+", label: "Startups Supported" },
+              { end: 125, suffix: " Cr+", prefix: "\u20B9", label: "Fund Raised" },
+              { end: 1000, suffix: " Cr+", prefix: "\u20B9", label: "Combined Valuation" },
             ].map((stat) => (
               <div key={stat.label} className="text-center">
                 <AnimatedCounter
@@ -250,22 +255,45 @@ export default function IncubationPage() {
                 <h3 className="text-lg font-bold text-foreground mb-3">
                   {program.title}
                 </h3>
-                <p className="text-sm text-text-muted leading-relaxed mb-5 flex-1">
+                <p className="text-sm text-text-muted leading-relaxed mb-5">
                   {program.description}
                 </p>
-                <ul className="space-y-2">
+                <h4 className="text-xs font-semibold uppercase tracking-wider text-primary mb-3">
+                  Funding Support
+                </h4>
+                <ul className="space-y-2 mb-5">
+                  {program.funding.map((item) => (
+                    <li key={item.label} className="flex items-start gap-2 text-sm">
+                      <div className="mt-2 w-1.5 h-1.5 bg-primary rounded-full shrink-0" />
+                      <span className="text-text-muted leading-relaxed">
+                        <span className="text-foreground font-medium">{item.label}:</span>{" "}
+                        {item.text}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+                <h4 className="text-xs font-semibold uppercase tracking-wider text-primary mb-3">
+                  Key Highlights at ACIC-BMU
+                </h4>
+                <ul className="space-y-2 mb-6">
                   {program.highlights.map((highlight) => (
-                    <li
-                      key={highlight}
-                      className="flex items-center gap-2 text-sm"
-                    >
-                      <div className="w-1.5 h-1.5 bg-primary rounded-full shrink-0" />
-                      <span className="text-foreground font-medium">
+                    <li key={highlight} className="flex items-start gap-2 text-sm">
+                      <div className="mt-2 w-1.5 h-1.5 bg-primary rounded-full shrink-0" />
+                      <span className="text-foreground font-medium leading-relaxed">
                         {highlight}
                       </span>
                     </li>
                   ))}
                 </ul>
+                <a
+                  href={program.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Learn more about ${program.title} (opens in a new tab)`}
+                  className="mt-auto inline-flex items-center gap-1 text-sm font-semibold text-primary hover:text-primary-dark transition-colors"
+                >
+                  Learn more <ArrowRight className="w-4 h-4" />
+                </a>
                 <p className="mt-5 pt-4 border-t border-border/60 text-xs text-text-muted italic">
                   Scheme guidelines applicable
                 </p>

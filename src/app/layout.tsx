@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "ACIC-BMU Foundation",
     description:
-      "Innovating Ideas, Transforming Ventures — 110+ startups supported, 600+ women empowered.",
+      "Innovating Ideas, Transforming Ventures — 135+ startups supported, 800+ women empowered.",
   },
 };
 

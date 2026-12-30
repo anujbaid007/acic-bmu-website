@@ -3,43 +3,20 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
-import { Search, Rocket, Building2 } from "lucide-react";
+import { Search, Rocket, Building2, ArrowUpRight } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
 import AnimatedCounter from "@/components/ui/AnimatedCounter";
 import { Spotlight } from "@/components/ui/spotlight";
+import { portfolioStartups, earlierStartups } from "@/data/startups";
 
-const startups = [
-  { name: "BatX Energies Pvt. Ltd.", year: 2021, founder: "Utkarsh Singh & Vikrant Singh", desc: "Lithium-ion battery recycling with Zero Waste-Zero Emission technology", logo: "/images/startups/batx-energies.svg", category: "SISF" },
-  { name: "Femzo India (Fery)", year: 2023, founder: "Ajay Kumar & Vindhya Mehrotra", desc: "Electric mobility solutions", logo: "/images/startups/femzo-india-private-limited.png", category: "SISF" },
-  { name: "Vayuguard Climate Tech", year: 2023, founder: "Kapil Kapoor", desc: "Air purification solutions", logo: "/images/startups/vayuguard-climate-tech-private-limited.svg", category: "SISF" },
-  { name: "Agaamin Technologies", year: 2023, founder: "T. Peethambaran", desc: "Digital identity solutions", logo: "/images/startups/agaamin-technologies-private-limited.png", category: "SAMRIDH" },
-  { name: "ITX Care (Dr at Home)", year: 2024, founder: "Shalendra Sinha & Venkata Pulipati", desc: "Healthcare at your doorstep", logo: "/images/startups/itx-care-private-limited.png", category: "SAMRIDH" },
-  { name: "Inconel Technologies", year: 2025, founder: "Prashant Rana", desc: "IoT-based safety compliance monitoring", logo: "/images/startups/inconel-technologies-private-limited.png", category: "SAMRIDH" },
-  { name: "Emiant Innovations", year: 2024, founder: "Akshay Kumar", desc: "Innovation solutions", logo: "/images/startups/emiant-innovations-private-limited.png", category: "Genesis" },
-  { name: "Kagaku Technology", year: 2024, founder: "Unknown", desc: "Technology solutions", logo: "/images/startups/kagaku-technology-private-limited.webp", category: "Genesis" },
-  { name: "LEAP10X Training", year: 2024, founder: "Harshit and Ankur", desc: "Frontline workforce management", logo: "/images/startups/leap10x-training-private-limited.svg", category: "SAMRIDH" },
-  { name: "Grepbio Datalab", year: 2025, founder: "Kalaivani", desc: "Graphical data analysis for biologists", logo: "/images/startups/grepbio-datalab-private-limited.svg", category: "Genesis" },
-  { name: "Fexo GenAI Technologies", year: 2024, founder: "Unknown", desc: "Generative AI solutions", logo: "/images/startups/fexo-genai-technologies-private-limited.png", category: "Genesis" },
-  { name: "Road Pilot Technologies", year: 2023, founder: "Nitin Kumar Sharma", desc: "Road transportation solutions", category: "SISF" },
-  { name: "Contriver Autonomous Systems", year: 2023, founder: "Utkarsh Ahuja", desc: "Aviation and aerospace components", category: "SISF" },
-  { name: "FarmOR Agri Solutions", year: 2023, founder: "Venkata Sai Teja", desc: "Agri inputs supply chain", category: "SAMRIDH" },
-  { name: "Vendorboat", year: 2023, founder: "Vivek Mittal", desc: "B2B manufacturing & supply chain", category: "SAMRIDH" },
-  { name: "Flylab Solutions", year: 2024, founder: "Atharva Naik", desc: "Drone aggregator platform", category: "Genesis" },
-  { name: "Raptee Energy", year: 2025, founder: "Dinesh Ramkumar", desc: "High-voltage electric motorcycles", logo: "/images/samridh/raptee-energy-private-limited.svg", category: "Genesis" },
-  { name: "TORUS Robotics", year: 2025, founder: "Vibhakar Senthil Kumar", desc: "Axial flux motors: 50% lighter, 15% more efficient", logo: "/images/samridh/torus-robotics-pvt-ltd.png", category: "Genesis" },
-  { name: "Spaceman Craft", year: 2025, founder: "Praveen Kumar N", desc: "Electric thrusters for satellite propulsion", logo: "/images/samridh/spaceman-craft-private-limited.png", category: "Genesis" },
-  { name: "Blurgs AI", year: 2025, founder: "Roshan Raj", desc: "Maritime and defence data analytics", logo: "/images/samridh/blurgs-innovations-private-limited.avif", category: "Genesis" },
-  { name: "BLINC Smart Homes", year: 2025, founder: "Ishwariya Senthilnathan", desc: "IoT smart switches with Thread & Matter", category: "Genesis" },
-  { name: "Gadget Guruz", year: 2025, founder: "Prateek Sharma", desc: "Nationwide gadget repair and recycling", logo: "/images/samridh/gadget-guruz.webp", category: "Genesis" },
-  { name: "Uneverse", year: 2025, founder: "Manohar Bethapudi", desc: "Sodium-ion battery technology", logo: "/images/samridh/uneverse.webp", category: "Genesis" },
-];
+const startups = [...portfolioStartups, ...earlierStartups];
 
-const categories = ["All", "SISF Startups", "SAMRIDH Startups", "Genesis Startups"];
+const categories = ["All", "SISFS Startups", "SAMRIDH Startups", "Genesis Startups"];
 
 const stats = [
-  { end: 110, suffix: "+", label: "Startups Incubated" },
-  { end: 110, suffix: " Cr+", prefix: "₹", label: "Funding Raised" },
-  { end: 850, suffix: " Cr+", prefix: "₹", label: "Combined Valuation" },
+  { end: 135, suffix: "+", label: "Startups Supported" },
+  { end: 125, suffix: " Cr+", prefix: "₹", label: "Funding Raised" },
+  { end: 1000, suffix: " Cr+", prefix: "₹", label: "Combined Valuation" },
 ];
 
 const fadeUp = {
@@ -54,12 +31,12 @@ export default function StartupsPage() {
   const filtered = startups.filter((s) => {
     const matchesSearch =
       s.name.toLowerCase().includes(search.toLowerCase()) ||
-      s.founder.toLowerCase().includes(search.toLowerCase()) ||
+      (s.founder ?? "").toLowerCase().includes(search.toLowerCase()) ||
       s.desc.toLowerCase().includes(search.toLowerCase());
 
     const matchesCategory =
       activeCategory === "All" ||
-      (activeCategory === "SISF Startups" && s.category === "SISF") ||
+      (activeCategory === "SISFS Startups" && s.category === "SISF") ||
       (activeCategory === "SAMRIDH Startups" && s.category === "SAMRIDH") ||
       (activeCategory === "Genesis Startups" && s.category === "Genesis");
 
@@ -96,12 +73,12 @@ export default function StartupsPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-3xl mx-auto"
+            className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-3 lg:gap-6 max-w-4xl mx-auto"
           >
             {stats.map((stat) => (
               <div
                 key={stat.label}
-                className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/10"
+                className="bg-white/10 backdrop-blur-sm rounded-2xl px-1 py-6 border border-white/10"
               >
                 <AnimatedCounter
                   end={stat.end}
@@ -175,16 +152,16 @@ export default function StartupsPage() {
                   layout
                   className="group"
                 >
-                  <div className="bg-white rounded-2xl p-6 h-full border border-border/50 hover:border-primary/30 hover:shadow-lg transition-all duration-300">
+                  <div className="bg-white rounded-2xl p-6 h-full flex flex-col border border-border/50 hover:border-primary/30 hover:shadow-lg transition-all duration-300">
                     {/* Logo */}
-                    <div className="w-14 h-14 mb-4 flex items-center justify-center rounded-xl bg-section-alt overflow-hidden">
+                    <div className="w-full h-24 mb-4 p-3 flex items-center justify-center rounded-xl bg-white border border-border/50 overflow-hidden">
                       {startup.logo ? (
                         <Image
                           src={startup.logo}
                           alt={startup.name}
-                          width={56}
-                          height={56}
-                          className="w-full h-full object-contain p-1"
+                          width={220}
+                          height={96}
+                          className="w-full h-full object-contain"
                         />
                       ) : (
                         <Building2 className="w-6 h-6 text-primary/50" />
@@ -195,12 +172,25 @@ export default function StartupsPage() {
                     <h3 className="text-base font-bold text-foreground group-hover:text-primary transition-colors mb-1">
                       {startup.name}
                     </h3>
-                    <p className="text-xs text-text-muted mb-2">
-                      {startup.founder} &middot; {startup.year}
-                    </p>
+                    {startup.founder && (
+                      <p className="text-xs text-text-muted mb-2">
+                        {startup.founder} &middot; {startup.year}
+                      </p>
+                    )}
                     <p className="text-sm text-text-muted leading-relaxed">
                       {startup.desc}
                     </p>
+                    {startup.website && (
+                      <a
+                        href={startup.website}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`Visit ${startup.name} website (opens in a new tab)`}
+                        className="mt-auto pt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary hover:text-primary-dark transition-colors"
+                      >
+                        Visit website <ArrowUpRight className="w-4 h-4" />
+                      </a>
+                    )}
                   </div>
                 </motion.div>
               ))}

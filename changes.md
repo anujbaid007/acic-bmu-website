@@ -112,3 +112,16 @@ The remaining 35 photos on the site are roughly square already and weren't indiv
 ## Verification
 
 Every change was checked with `npx tsc --noEmit` (exit 0) and `npx eslint` (clean). Layout-affecting changes — the logo swap, the hero spacing fix, and the partners marquee — were additionally verified live in the browser at mobile, lg, and xl breakpoints. All 45 partner logo paths and all 52 referenced people-photo paths were confirmed to resolve on disk.
+
+---
+
+# Client updates, 30 Dec 2026
+
+Sources: `Website Changes.docx`, `Website content 17 11.docx`, `ACIC_BMU_Startup_Portfolio.xlsx`, the client's WhatsApp messages and the shared Drive folder.
+
+- **Numbers, everywhere they appear:** 135+ startups supported, ₹125 Cr+ funding raised, ₹1000 Cr+ combined valuation, 800+ women (Mera Business). The Startups page boxes now fit the longer numbers.
+- **Startups:** all 37 companies from the sheet, with logo, description and website link. Data lives in `src/data/startups.ts` and also feeds the homepage logo grid. Seven earlier startups that are not in the sheet were kept (`earlierStartups`).
+- **Government schemes:** SISFS, GENESIS and SAMRIDH rewritten from the client's text, with funding support, highlights and links (closes items 1 to 3 of the blocked list above).
+- **BOSCH-BMU Innovation Challenge:** "BOSCH Limited", 24 innovators, new focus area and support lines.
+- **Team:** Ms Tanya Sachdeva added (Siraj Khan had been removed in August).
+- **Open, client to confirm:** the SAMRIDH and Genesis labels on the Startups filter look swapped compared with the Drive folders; 21 new startups have no scheme label and appear only under "All".

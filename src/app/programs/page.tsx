@@ -24,7 +24,7 @@ const programs = [
     icon: Rocket,
     href: "/programs/incubation",
     image: "/images/programs/mera-business/dsc00991.jpg",
-    stats: "110+ Startups Supported",
+    stats: "135+ Startups Supported",
   },
   {
     title: "Yuva Udyami",
@@ -42,7 +42,7 @@ const programs = [
     icon: Users,
     href: "/programs/mera-business",
     image: "/images/programs/mera-business/hero.jpg",
-    stats: "600+ Women Empowered",
+    stats: "800+ Women Empowered",
   },
   {
     title: "Corporate Innovation",
@@ -109,10 +109,10 @@ export default function ProgramsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
-              { end: 110, suffix: "+", label: "Startups Supported" },
-              { end: 110, suffix: " Cr+", prefix: "\u20B9", label: "Funds Raised" },
-              { end: 600, suffix: "+", label: "Women Empowered" },
-              { end: 850, suffix: " Cr+", prefix: "\u20B9", label: "Combined Valuation" },
+              { end: 135, suffix: "+", label: "Startups Supported" },
+              { end: 125, suffix: " Cr+", prefix: "\u20B9", label: "Funds Raised" },
+              { end: 800, suffix: "+", label: "Women Empowered" },
+              { end: 1000, suffix: " Cr+", prefix: "\u20B9", label: "Combined Valuation" },
             ].map((stat) => (
               <div key={stat.label} className="text-center">
                 <AnimatedCounter

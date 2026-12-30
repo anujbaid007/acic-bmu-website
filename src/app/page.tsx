@@ -67,7 +67,7 @@ const programs = [
     icon: Users,
     href: "/programs/mera-business",
     image: "/images/programs/mera-business/hero.jpg",
-    stats: "600+ Women Trained",
+    stats: "800+ Women Trained",
   },
   {
     title: "Yuva Udyami",
@@ -85,7 +85,7 @@ const programs = [
     icon: Rocket,
     href: "/programs/incubation",
     image: "/images/programs/bosch/bosch-2.jpg",
-    stats: "110+ Startups Supported",
+    stats: "135+ Startups Supported",
   },
   {
     title: "Corporate Innovation",
@@ -118,19 +118,19 @@ const startups = [
     name: "Vayuguard Climate Tech",
     description: "Advanced air purification solutions for healthier environments",
     logo: "/images/startups/vayuguard-climate-tech-private-limited.svg",
-    website: "https://vayuguard.com/",
+    website: "https://www.vayuguard.com/",
   },
   {
     name: "Femzo India",
     description: "Electric mobility solutions for sustainable transportation",
     logo: "/images/startups/femzo-india-private-limited.png",
-    website: "https://feryrides.co.in/",
+    website: "https://feryrides.com/",
   },
   {
     name: "Kagaku Technology",
     description: "Innovative technology solutions for modern challenges",
     logo: "/images/startups/kagaku-technology-private-limited.webp",
-    website: "https://scitechindustries.com/",
+    website: "https://www.scitechindustries.com/",
   },
   {
     name: "Inconel Technologies",
@@ -142,7 +142,7 @@ const startups = [
     name: "Itx Care (Dr at Home)",
     description: "Healthcare solutions bringing doctors to your doorstep",
     logo: "/images/startups/itx-care-private-limited.png",
-    website: "https://www.doctorathome.in/",
+    website: "https://doctorathome.co.in/",
   },
 ];
 
@@ -333,7 +333,7 @@ function StartupScrollSection({ startups }: { startups: { name: string; descript
             {/* CTA card */}
             <div className="min-w-[50vw] lg:min-w-[30vw] h-[40vh] rounded-3xl overflow-hidden relative flex flex-col items-center justify-center text-center p-8 bg-primary/5 border-2 border-dashed border-primary/30">
               <h4 className="text-xl font-bold text-foreground mb-2">And Many More...</h4>
-              <p className="text-sm text-text-muted mb-6">110+ startups incubated across multiple sectors</p>
+              <p className="text-sm text-text-muted mb-6">135+ startups supported across multiple sectors</p>
               <Link href="/startups" className="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary text-primary font-semibold rounded-full hover:bg-primary hover:text-white transition-all">
                 View All Startups <ArrowRight className="w-4 h-4" />
               </Link>
@@ -399,9 +399,9 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
-              { end: 110, suffix: "+", label: "Startups Supported" },
-              { end: 850, suffix: " Cr+", prefix: "\u20B9", label: "Combined Valuation" },
-              { end: 600, suffix: "+", label: "Women Empowered" },
+              { end: 135, suffix: "+", label: "Startups Supported" },
+              { end: 1000, suffix: " Cr+", prefix: "\u20B9", label: "Combined Valuation" },
+              { end: 800, suffix: "+", label: "Women Empowered" },
               { end: 50, suffix: "+", label: "Industry Experts" },
             ].map((stat) => (
               <div key={stat.label} className="text-center">

@@ -21,12 +21,11 @@ const subPrograms = [
   {
     title: "BOSCH-BMU Innovation Challenge",
     description:
-      "A structured innovation program jointly organized by BOSCH India Foundation and BML Munjal University, with implementation support from ACIC-BMU Foundation \u2014 identifying and supporting innovators working on breakthrough solutions in Road Safety and Sustainable, Inclusive Mobility.",
+      "A structured innovation program jointly organized by BOSCH Limited and BML Munjal University, with implementation support from ACIC-BMU Foundation \u2014 identifying and supporting innovators working on breakthrough solutions in Road Safety and Sustainable, Inclusive Mobility.",
     highlights: [
-      "8 innovators shortlisted for the first cohort",
-      "Focus: Road Safety & Sustainable Mobility",
-      "2-day bootcamp: 26\u201327 March 2026",
-      "Held at BMU campus, Gurugram",
+      "24 innovators selected",
+      "Focus Area: Road Safety, Sustainable & Inclusive Mobility",
+      "Key Programme Support: Bootcamps, One-on-One Mentorship, Industry / Corporate Connect, Demo Day",
     ],
     icon: Car,
     image: "/images/programs/bosch/bosch-1.png",

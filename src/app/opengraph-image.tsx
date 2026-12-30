@@ -74,11 +74,11 @@ export default async function Image() {
               color: "rgba(255,255,255,0.6)",
             }}
           >
-            <span>110+ Startups</span>
+            <span>135+ Startups</span>
             <span>|</span>
-            <span>600+ Women Empowered</span>
+            <span>800+ Women Empowered</span>
             <span>|</span>
-            <span>850 Cr+ Valuation</span>
+            <span>1000 Cr+ Valuation</span>
           </div>
         </div>
         <div
