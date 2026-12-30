@@ -5,49 +5,50 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
+import EventStats from "@/components/ui/EventStats";
 
 const subPrograms = [
   {
     title: "Foundation Programme for Aspiring Entrepreneurs (FPAE)",
     description:
       "A 12-week pre-incubation program designed for students of Government Polytechnic Colleges, helping them develop entrepreneurial skills and turn ideas into viable projects.",
-    image: "/images/events/fpae.webp",
+    image: "/images/events/photos/fpae.webp",
   },
   {
     title: "Ideathon",
     description:
       "A platform for innovation convergence — bringing together students, mentors, and industry leaders to brainstorm, ideate, and develop solutions for real-world challenges.",
-    image: "/images/events/ideathon.webp",
+    image: "/images/events/photos/ideathon.webp",
   },
   {
     title: "HULT Prize",
     description:
       "A global social entrepreneurship competition encouraging students to address critical global issues aligned with the UN Sustainable Development Goals (SDGs).",
-    image: "/images/events/hult-prize.webp",
+    image: "/images/events/photos/hult-prize.webp",
   },
   {
     title: "HackBMU",
     description:
       "A 24-hour innovation marathon bringing together student teams from across the country to develop tech-driven solutions under the theme 'Disrupt the Norm.'",
-    image: "/images/events/hackathon.webp",
+    image: "/images/events/photos/hackathon.webp",
   },
   {
     title: "Entrepreneurship Game",
     description:
       "A fast-paced idea challenge that simulates entrepreneurial decision-making, helping participants understand business dynamics in a competitive, gamified environment.",
-    image: "/images/events/entrepreneurship-game.webp",
+    image: "/images/events/photos/entrepreneurship-game.webp",
   },
   {
     title: "Problem Worth Solving",
     description:
       "A problem-first thinking program that trains students to identify genuine pain points in society and develop solutions that address root causes, not symptoms.",
-    image: "/images/events/problem-worth-solving.webp",
+    image: "/images/events/photos/problem-worth-solving.webp",
   },
   {
     title: "ATL Student Innovator Programme",
     description:
       "Designed for school students up to class 12th, this program nurtures early innovation skills through hands-on tinkering, prototyping, and mentorship support.",
-    image: "/images/events/atl-student-innovator.webp",
+    image: "/images/events/photos/atl-student-innovator.webp",
   },
   {
     title: "UDAAN — Idea to Impact",
@@ -104,7 +105,7 @@ export default function YuvaUdyamiPage() {
             >
               <div className="relative rounded-2xl overflow-hidden shadow-2xl">
                 <Image
-                  src="/images/events/fpae.webp"
+                  src="/images/events/photos/fpae.webp"
                   alt="Yuva Udyami Programme"
                   width={600}
                   height={400}
@@ -155,6 +156,7 @@ export default function YuvaUdyamiPage() {
                     <p className="text-sm text-text-muted leading-relaxed flex-1">
                       {program.description}
                     </p>
+                    <EventStats image={program.image} />
                   </div>
                 </div>
               </motion.div>

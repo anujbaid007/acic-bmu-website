@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
+import { facilities } from "@/data/facilities";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 
 interface GalleryImage {
@@ -14,23 +15,23 @@ interface GalleryImage {
 }
 
 const galleryImages: GalleryImage[] = [
-  { src: "/images/events/fpae.webp", title: "Faculty Programme on Applied Entrepreneurship", desc: "Empowering educators with entrepreneurial skills" },
-  { src: "/images/infrastructure/1.png", title: "ACIC Infrastructure", desc: "State-of-the-art innovation facilities" },
-  { src: "/images/infrastructure/2.png", title: "Workspace", desc: "Modern co-working environment" },
-  { src: "/images/events/ideathon.webp", title: "Ideathon", desc: "Where ideas take shape" },
-  { src: "/images/infrastructure/3.png", title: "Collaborative Space", desc: "Designed for teamwork and creativity" },
-  { src: "/images/events/hackathon.webp", title: "Hackathon", desc: "48 hours of building and learning" },
-  { src: "/images/infrastructure/4.png", title: "Innovation Lab", desc: "Prototyping and testing ground" },
-  { src: "/images/events/hult-prize.webp", title: "Hult Prize", desc: "Global social entrepreneurship competition" },
-  { src: "/images/infrastructure/5.webp", title: "Meeting Room", desc: "Private meeting and mentoring spaces" },
-  { src: "/images/events/entrepreneurship-game.webp", title: "Entrepreneurship Game", desc: "Learning entrepreneurship through play" },
-  { src: "/images/infrastructure/6.png", title: "Incubation Center", desc: "Where startups find their footing" },
-  { src: "/images/infrastructure/7.webp", title: "Event Hall", desc: "Hosting workshops and conferences" },
-  { src: "/images/events/problem-worth-solving.webp", title: "Problem Worth Solving", desc: "Identifying real-world challenges" },
-  { src: "/images/infrastructure/8.png", title: "Startup Bay", desc: "Dedicated space for startup teams" },
-  { src: "/images/events/atl-student-innovator.webp", title: "ATL Student Innovator Programme", desc: "Nurturing young innovators from ATL schools" },
-  { src: "/images/infrastructure/9.png", title: "Co-working Area", desc: "Open desks for early-stage founders" },
-  { src: "/images/infrastructure/10.webp", title: "Campus View", desc: "BMU campus innovation ecosystem" },
+  { src: "/images/events/photos/fpae.webp", title: "Foundation Programme for Aspiring Entrepreneurs", desc: "12-week pre-incubation programme for polytechnic students" },
+  { ...facilities[0], desc: "Shared desks with printing" },
+  { ...facilities[1], desc: "Private rooms for startup teams" },
+  { src: "/images/events/photos/ideathon.webp", title: "Ideathon", desc: "Where ideas take shape" },
+  { ...facilities[2], desc: "Tele-meetings with a whiteboard at hand" },
+  { src: "/images/events/photos/hackathon.webp", title: "Hackathon", desc: "24 hours of building and learning" },
+  { ...facilities[3], desc: "Workshops and small-group sessions" },
+  { src: "/images/events/photos/hult-prize.webp", title: "Hult Prize", desc: "Global social entrepreneurship competition" },
+  { ...facilities[4], desc: "Open desks for early-stage founders" },
+  { src: "/images/events/photos/entrepreneurship-game.webp", title: "Entrepreneurship Game", desc: "Learning entrepreneurship through play" },
+  { ...facilities[5], desc: "Think out loud with your team" },
+  { ...facilities[6], desc: "Relaxed seating in the open area" },
+  { src: "/images/events/photos/problem-worth-solving.webp", title: "Problem Worth Solving", desc: "Identifying real-world challenges" },
+  { ...facilities[7], desc: "For the breaks in between" },
+  { src: "/images/events/photos/atl-student-innovator.webp", title: "ATL Student Innovator Programme", desc: "Nurturing young innovators from ATL schools" },
+  { ...facilities[8], desc: "Safe storage for every startup" },
+  { ...facilities[9], desc: "Flexible space for groups" },
 ];
 
 export default function GalleryPage() {
@@ -122,11 +123,11 @@ export default function GalleryPage() {
                         src={image.src}
                         alt={image.title}
                         fill
-                        className="object-cover object-bottom transition-transform duration-500 group-hover:scale-110"
+                        className="object-cover transition-transform duration-500 group-hover:scale-110"
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-                      <div className="absolute bottom-0 left-0 right-0 p-4 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent" />
+                      <div className="absolute bottom-0 left-0 right-0 p-4">
                         <h3 className="text-sm font-bold text-white">{image.title}</h3>
                         <p className="text-xs text-white/70 mt-0.5">{image.desc}</p>
                       </div>

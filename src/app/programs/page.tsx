@@ -32,7 +32,7 @@ const programs = [
       "A youth-focused initiative cultivating entrepreneurial thinking through training, mentorship, hackathons, ideathons, and real-world exposure for the next generation of changemakers.",
     icon: GraduationCap,
     href: "/programs/yuva-udyami",
-    image: "/images/events/fpae.webp",
+    image: "/images/events/photos/fpae.webp",
     stats: "1000+ Youth Impacted",
   },
   {

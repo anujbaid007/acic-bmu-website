@@ -15,6 +15,7 @@ import {
   Building2,
 } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
+import { facilities } from "@/data/facilities";
 import AnimatedCounter from "@/components/ui/AnimatedCounter";
 
 const supportAreas = [
@@ -213,16 +214,19 @@ export default function IncubationPage() {
               transition={{ duration: 0.6 }}
               className="grid grid-cols-2 gap-4"
             >
-              {[2, 3, 4, 5].map((n) => (
-                <div key={n} className="rounded-2xl overflow-hidden">
-                  <Image
-                    src={`/images/infrastructure/${n}.png`}
-                    alt={`Innovation Space ${n}`}
-                    width={300}
-                    height={220}
-                    className="w-full h-44 object-cover object-bottom hover:scale-105 transition-transform duration-500"
-                  />
-                </div>
+              {facilities.slice(1, 5).map((f) => (
+                <figure key={f.src}>
+                  <div className="rounded-2xl overflow-hidden">
+                    <Image
+                      src={f.src}
+                      alt=""
+                      width={600}
+                      height={400}
+                      className="w-full h-36 sm:h-44 object-cover hover:scale-105 transition-transform duration-500"
+                    />
+                  </div>
+                  <figcaption className="mt-2 text-sm font-medium text-foreground leading-snug">{f.title}</figcaption>
+                </figure>
               ))}
             </motion.div>
           </div>

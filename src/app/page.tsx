@@ -152,19 +152,19 @@ const events = [
     title: "Foundation Programme for Aspiring Entrepreneurs",
     description:
       "12-week pre-incubation programme empowering early-stage student innovators from Government Polytechnic Colleges in Haryana.",
-    image: "/images/events/fpae.webp",
+    image: "/images/events/photos/fpae.webp",
   },
   {
     title: "HackBMU Hackathon",
     description:
       "24-hour innovation marathon bringing together student teams to develop tech-driven solutions under 'Disrupt the Norm.'",
-    image: "/images/events/hackathon.webp",
+    image: "/images/events/photos/hackathon.webp",
   },
   {
     title: "HULT Prize",
     description:
       "Social entrepreneurship competition encouraging students to address critical global issues aligned with the UN SDGs.",
-    image: "/images/events/hult-prize.webp",
+    image: "/images/events/photos/hult-prize.webp",
   },
 ];
 
@@ -497,7 +497,7 @@ export default function HomePage() {
               <motion.div key={event.title} custom={i} variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
                 <div className="bg-white rounded-xl md:rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all border border-border/50 h-full">
                   <div className="relative h-28 md:h-48 overflow-hidden">
-                    <Image src={event.image} alt={event.title} fill sizes="(max-width: 768px) 50vw, 33vw" className="object-cover object-bottom hover:scale-105 transition-transform duration-500" />
+                    <Image src={event.image} alt={event.title} fill sizes="(max-width: 768px) 50vw, 33vw" className="object-cover hover:scale-105 transition-transform duration-500" />
                   </div>
                   <div className="p-3 md:p-6">
                     <h3 className="text-sm md:text-lg font-bold text-foreground mb-1 md:mb-2">{event.title}</h3>

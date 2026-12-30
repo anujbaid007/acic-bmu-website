@@ -94,17 +94,20 @@ body {
 }
 
 .animate-scroll-left {
-  animation: scroll-left 100s linear infinite;
+  animation: scroll-left 42s linear infinite;
 }
 
 @media (min-width: 768px) {
   .animate-scroll-left {
-    animation: scroll-left 120s linear infinite;
+    animation: scroll-left 52s linear infinite;
   }
 }
 
-.animate-scroll-left:hover {
-  animation-play-state: paused;
+/* Only for a real mouse: on phones a tap would leave the strip stuck. */
+@media (hover: hover) and (pointer: fine) {
+  .animate-scroll-left:hover {
+    animation-play-state: paused;
+  }
 }
 
 /* Spotlight animation */

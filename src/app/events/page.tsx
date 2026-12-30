@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import { Calendar, ArrowRight } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
+import EventStats from "@/components/ui/EventStats";
 import { Spotlight } from "@/components/ui/spotlight";
 
 interface EventItem {
@@ -17,43 +18,43 @@ const events: EventItem[] = [
     title: "Foundation Programme for Aspiring Entrepreneurs",
     description:
       "12-week pre-incubation programme for Government Polytechnic students in Haryana, building entrepreneurial foundations from the ground up.",
-    image: "/images/events/fpae.webp",
+    image: "/images/events/photos/fpae.webp",
   },
   {
     title: "Ideathon",
     description:
       "A platform where innovation and entrepreneurship converge — participants pitch ideas, collaborate, and receive expert feedback.",
-    image: "/images/events/ideathon.webp",
+    image: "/images/events/photos/ideathon.webp",
   },
   {
     title: "HULT Prize",
     description:
       "Social entrepreneurship competition aligned with UN Sustainable Development Goals, challenging students to solve global issues.",
-    image: "/images/events/hult-prize.webp",
+    image: "/images/events/photos/hult-prize.webp",
   },
   {
     title: "HackBMU Hackathon",
     description:
       "24-hour innovation marathon for student teams to develop tech-driven solutions under the theme 'Disrupt the Norm.'",
-    image: "/images/events/hackathon.webp",
+    image: "/images/events/photos/hackathon.webp",
   },
   {
     title: "Entrepreneurship Game",
     description:
       "A fast-paced idea challenge designed to ignite entrepreneurial thinking and rapid problem-solving skills.",
-    image: "/images/events/entrepreneurship-game.webp",
+    image: "/images/events/photos/entrepreneurship-game.webp",
   },
   {
     title: "Problem Worth Solving",
     description:
       "An interactive programme encouraging problem-first thinking — helping participants identify real challenges before building solutions.",
-    image: "/images/events/problem-worth-solving.webp",
+    image: "/images/events/photos/problem-worth-solving.webp",
   },
   {
     title: "ATL Student Innovator Programme",
     description:
       "Designed for school students up to 12th grade to brainstorm creative solutions and develop an innovation mindset.",
-    image: "/images/events/atl-student-innovator.webp",
+    image: "/images/events/photos/atl-student-innovator.webp",
   },
   {
     title: "Graduation Ceremony (Mera Business)",
@@ -160,6 +161,7 @@ export default function EventsPage() {
                     <p className="text-sm text-text-muted leading-relaxed flex-1">
                       {event.description}
                     </p>
+                    <EventStats image={event.image} />
                   </div>
                 </div>
               </motion.div>

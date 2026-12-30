@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import { Target, Eye, Rocket, Users, Building2 } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
+import { facilities } from "@/data/facilities";
 import { Spotlight } from "@/components/ui/spotlight";
 
 const fadeUp = {
@@ -315,24 +316,27 @@ export default function AboutPage() {
             description="Contemporary facilities designed to support innovators and startups at every stage of their journey."
           />
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
-            {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n, i) => (
-              <motion.div
-                key={n}
+            {facilities.map((f, i) => (
+              <motion.figure
+                key={f.src}
                 custom={i}
                 variants={fadeUp}
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: true }}
-                className="rounded-2xl overflow-hidden group"
+                className="group"
               >
-                <Image
-                  src={`/images/infrastructure/${n}.png`}
-                  alt={`Infrastructure ${n}`}
-                  width={300}
-                  height={220}
-                  className="w-full h-40 object-cover object-bottom group-hover:scale-105 transition-transform duration-500"
-                />
-              </motion.div>
+                <div className="rounded-2xl overflow-hidden">
+                  <Image
+                    src={f.src}
+                    alt=""
+                    width={600}
+                    height={400}
+                    className="w-full h-36 sm:h-40 object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                </div>
+                <figcaption className="mt-2 text-sm font-medium text-foreground leading-snug">{f.title}</figcaption>
+              </motion.figure>
             ))}
           </div>
         </div>
