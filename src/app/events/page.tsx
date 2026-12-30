@@ -17,43 +17,43 @@ const events: EventItem[] = [
     title: "Foundation Programme for Aspiring Entrepreneurs",
     description:
       "12-week pre-incubation programme for Government Polytechnic students in Haryana, building entrepreneurial foundations from the ground up.",
-    image: "/images/events/fpae.jpg",
+    image: "/images/events/fpae.webp",
   },
   {
     title: "Ideathon",
     description:
       "A platform where innovation and entrepreneurship converge — participants pitch ideas, collaborate, and receive expert feedback.",
-    image: "/images/events/ideathon.jpg",
+    image: "/images/events/ideathon.webp",
   },
   {
     title: "HULT Prize",
     description:
       "Social entrepreneurship competition aligned with UN Sustainable Development Goals, challenging students to solve global issues.",
-    image: "/images/events/hult-prize.jpg",
+    image: "/images/events/hult-prize.webp",
   },
   {
     title: "HackBMU Hackathon",
     description:
       "24-hour innovation marathon for student teams to develop tech-driven solutions under the theme 'Disrupt the Norm.'",
-    image: "/images/events/hackathon.jpg",
+    image: "/images/events/hackathon.webp",
   },
   {
     title: "Entrepreneurship Game",
     description:
       "A fast-paced idea challenge designed to ignite entrepreneurial thinking and rapid problem-solving skills.",
-    image: "/images/events/entrepreneurship-game.jpg",
+    image: "/images/events/entrepreneurship-game.webp",
   },
   {
     title: "Problem Worth Solving",
     description:
       "An interactive programme encouraging problem-first thinking — helping participants identify real challenges before building solutions.",
-    image: "/images/events/problem-worth-solving.jpg",
+    image: "/images/events/problem-worth-solving.webp",
   },
   {
     title: "ATL Student Innovator Programme",
     description:
       "Designed for school students up to 12th grade to brainstorm creative solutions and develop an innovation mindset.",
-    image: "/images/events/atl-student-innovator.jpg",
+    image: "/images/events/atl-student-innovator.webp",
   },
   {
     title: "Graduation Ceremony (Mera Business)",

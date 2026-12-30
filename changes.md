@@ -124,4 +124,7 @@ Sources: `Website Changes.docx`, `Website content 17 11.docx`, `ACIC_BMU_Startup
 - **Government schemes:** SISFS, GENESIS and SAMRIDH rewritten from the client's text, with funding support, highlights and links (closes items 1 to 3 of the blocked list above).
 - **BOSCH-BMU Innovation Challenge:** "BOSCH Limited", 24 innovators, new focus area and support lines.
 - **Team:** Ms Tanya Sachdeva added (Siraj Khan had been removed in August).
-- **Open, client to confirm:** the SAMRIDH and Genesis labels on the Startups filter look swapped compared with the Drive folders; 21 new startups have no scheme label and appear only under "All".
+- **Scheme labels** on the Startups filter follow the client's Drive folders: SAMRIDH (9), Genesis (Eddybits, Grepbio). SISFS labels unchanged. Startups in neither folder have no label and show under "All".
+- **Hosting:** the site is now a static export on Cloudflare Pages (project `acic-bmu`, account anuj.aecpl), because the old Vercel project was disabled. Release: `npm run build`, then from `out/`: `bash ~/Desktop/Projects/MASTER/scripts/cf.sh pages deploy . --project-name acic-bmu --branch main`.
+- **When acic-bmu.in moves here:** change `metadataBase` in `src/app/layout.tsx`; the test address stays noindex (`public/_headers`).
+- **Pictures:** 22 heavy files turned into smaller webp files; `public/` went from 31 MB to about 17 MB.

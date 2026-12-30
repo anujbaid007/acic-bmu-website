@@ -28,7 +28,7 @@ const subPrograms = [
       "Key Programme Support: Bootcamps, One-on-One Mentorship, Industry / Corporate Connect, Demo Day",
     ],
     icon: Car,
-    image: "/images/programs/bosch/bosch-1.png",
+    image: "/images/programs/bosch/bosch-1.webp",
   },
 ];
 
@@ -97,7 +97,7 @@ export default function CorporateInnovationPage() {
             >
               <div className="relative rounded-2xl overflow-hidden shadow-2xl">
                 <Image
-                  src="/images/programs/bosch/bosch-3.jpg"
+                  src="/images/programs/bosch/bosch-3.webp"
                   alt="Corporate Innovation Programme"
                   width={600}
                   height={400}

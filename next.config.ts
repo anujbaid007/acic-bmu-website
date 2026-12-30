@@ -1,11 +1,10 @@
 import type { NextConfig } from "next";
 
+// Fully static site (hosted on Cloudflare Pages). The host does not resize
+// pictures, so keep files in public/ small: webp, at most 1600 px wide.
 const nextConfig: NextConfig = {
-  images: {
-    formats: ["image/webp", "image/avif"],
-    deviceSizes: [640, 750, 828, 1080, 1200, 1920],
-    imageSizes: [16, 32, 48, 64, 96, 128, 256],
-  },
+  output: "export",
+  images: { unoptimized: true },
 };
 
 export default nextConfig;

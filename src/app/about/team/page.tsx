@@ -42,7 +42,7 @@ const teamMembers = [
   {
     name: "Ms Neha Grover",
     role: "Executive",
-    photo: "/images/team/neha.png",
+    photo: "/images/team/neha.webp",
     linkedin: "https://www.linkedin.com/in/neha-grover-566a841a4",
     imageClass: "",
   },
@@ -63,7 +63,7 @@ const teamMembers = [
   {
     name: "Mr Chaitanya Pathania",
     role: "Management Trainee",
-    photo: "/images/team/chaitanya-pathania.jpeg",
+    photo: "/images/team/chaitanya-pathania.webp",
     linkedin: "https://www.linkedin.com/in/chaitanyafin",
     imageClass: "object-[center_15%]",
   },

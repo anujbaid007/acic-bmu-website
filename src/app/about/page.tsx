@@ -77,7 +77,7 @@ export default function AboutPage() {
                 <div className="space-y-4">
                   <div className="rounded-2xl overflow-hidden">
                     <Image
-                      src="/images/programs/mera-business/hero.jpg"
+                      src="/images/programs/mera-business/hero.webp"
                       alt="Mera Business Programme"
                       width={300}
                       height={400}
@@ -86,7 +86,7 @@ export default function AboutPage() {
                   </div>
                   <div className="rounded-2xl overflow-hidden">
                     <Image
-                      src="/images/programs/yuva/fpae-1.jpg"
+                      src="/images/programs/yuva/fpae-1.webp"
                       alt="Yuva Udyami Programme"
                       width={300}
                       height={250}
@@ -106,7 +106,7 @@ export default function AboutPage() {
                   </div>
                   <div className="rounded-2xl overflow-hidden">
                     <Image
-                      src="/images/programs/bosch/bosch-3.jpg"
+                      src="/images/programs/bosch/bosch-3.webp"
                       alt="BOSCH-BMU Innovation Challenge"
                       width={300}
                       height={400}

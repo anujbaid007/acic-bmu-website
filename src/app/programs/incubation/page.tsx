@@ -134,7 +134,7 @@ export default function IncubationPage() {
             >
               <div className="relative rounded-2xl overflow-hidden shadow-2xl">
                 <Image
-                  src="/images/programs/bosch/bosch-2.jpg"
+                  src="/images/programs/bosch/bosch-2.webp"
                   alt="Startup Incubation Hub"
                   width={600}
                   height={400}

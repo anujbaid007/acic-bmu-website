@@ -87,7 +87,7 @@ export default function CIFProgrammePage() {
             >
               <div className="relative rounded-2xl overflow-hidden shadow-2xl">
                 <Image
-                  src="/images/programs/cif/cif-arpit-maurya.jpg"
+                  src="/images/programs/cif/cif-arpit-maurya.webp"
                   alt="CIF Programme — recognising community innovators"
                   width={600}
                   height={450}
@@ -180,7 +180,7 @@ export default function CIFProgrammePage() {
               className="relative rounded-2xl overflow-hidden shadow-xl"
             >
               <Image
-                src="/images/programs/cif/cif-arpit-maurya.jpg"
+                src="/images/programs/cif/cif-arpit-maurya.webp"
                 alt="Arpit Maurya, CIF candidate, being recognised at ACIC-BMU"
                 width={700}
                 height={525}

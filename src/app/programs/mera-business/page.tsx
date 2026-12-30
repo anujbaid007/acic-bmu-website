@@ -133,7 +133,7 @@ export default function MeraBusinessPage() {
             >
               <div className="relative rounded-2xl overflow-hidden shadow-2xl">
                 <Image
-                  src="/images/programs/mera-business/hero.jpg"
+                  src="/images/programs/mera-business/hero.webp"
                   alt="Mera Business Programme"
                   width={600}
                   height={400}

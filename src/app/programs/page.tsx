@@ -23,7 +23,7 @@ const programs = [
       "From idea stage to growth stage — we provide structured incubation and acceleration with mentoring, infrastructure, funding access, and industry connections to build market-ready ventures.",
     icon: Rocket,
     href: "/programs/incubation",
-    image: "/images/programs/mera-business/dsc00991.jpg",
+    image: "/images/programs/mera-business/dsc00991.webp",
     stats: "135+ Startups Supported",
   },
   {
@@ -32,7 +32,7 @@ const programs = [
       "A youth-focused initiative cultivating entrepreneurial thinking through training, mentorship, hackathons, ideathons, and real-world exposure for the next generation of changemakers.",
     icon: GraduationCap,
     href: "/programs/yuva-udyami",
-    image: "/images/events/fpae.jpg",
+    image: "/images/events/fpae.webp",
     stats: "1000+ Youth Impacted",
   },
   {
@@ -41,7 +41,7 @@ const programs = [
       "Empowering women in rural and peri-urban areas to launch micro-businesses through structured training in business fundamentals, mentorship, and financial support for independence.",
     icon: Users,
     href: "/programs/mera-business",
-    image: "/images/programs/mera-business/hero.jpg",
+    image: "/images/programs/mera-business/hero.webp",
     stats: "800+ Women Empowered",
   },
   {
@@ -50,7 +50,7 @@ const programs = [
       "Fostering creativity, accelerating problem-solving, and driving strategic growth by enabling employees, startup partners, and industry experts to collaborate on innovation challenges.",
     icon: Building2,
     href: "/programs/corporate-innovation",
-    image: "/images/programs/mera-business/dsc02116-(1).jpg",
+    image: "/images/programs/mera-business/dsc02116-(1).webp",
     stats: "Multiple Corporate Partners",
   },
   {
@@ -59,7 +59,7 @@ const programs = [
       "A community innovation programme helping grassroots innovators solve real problems with technology — providing infrastructural, financial, and learning support to uplift and sustainably transform their communities.",
     icon: Sprout,
     href: "/programs/cif",
-    image: "/images/programs/cif/cif-arpit-maurya.jpg",
+    image: "/images/programs/cif/cif-arpit-maurya.webp",
     stats: "Community Innovation",
   },
 ];

@@ -29,13 +29,13 @@ const testimonials = [
   },
   {
     text: "The Yuva Udyami programme opened my eyes to entrepreneurship. From ideation workshops to real investor pitches, it was a transformative experience.",
-    image: "/images/logos/bmu-logo.png",
+    image: "/images/logos/bmu-logo.webp",
     name: "Student Innovator",
     role: "Yuva Udyami Participant",
   },
   {
     text: "Mera Business gave me the confidence and skills to start my own tailoring unit. The financial support and mentoring changed my family's future.",
-    image: "/images/logos/acic-logo.png",
+    image: "/images/logos/acic-logo.webp",
     name: "Women Entrepreneur",
     role: "Mera Business Beneficiary",
   },
@@ -53,7 +53,7 @@ const testimonials = [
   },
   {
     text: "The hackathons and ideathons organized by ACIC are some of the best in the region. They truly nurture innovation among young minds.",
-    image: "/images/logos/bmu-logo.png",
+    image: "/images/logos/bmu-logo.webp",
     name: "Faculty Member",
     role: "BML Munjal University",
   },
@@ -66,7 +66,7 @@ const programs = [
       "Empowering rural and peri-urban women to launch micro-businesses through structured training, mentorship, and seed funding support.",
     icon: Users,
     href: "/programs/mera-business",
-    image: "/images/programs/mera-business/hero.jpg",
+    image: "/images/programs/mera-business/hero.webp",
     stats: "800+ Women Trained",
   },
   {
@@ -84,7 +84,7 @@ const programs = [
       "Supporting startups from idea stage to growth stage with mentoring, infrastructure, funding access, and strong industry connections.",
     icon: Rocket,
     href: "/programs/incubation",
-    image: "/images/programs/bosch/bosch-2.jpg",
+    image: "/images/programs/bosch/bosch-2.webp",
     stats: "135+ Startups Supported",
   },
   {
@@ -93,7 +93,7 @@ const programs = [
       "Partnering with industry on innovation challenges and CSR-driven programmes that connect startups with corporates for pilots and scale.",
     icon: Building2,
     href: "/programs/corporate-innovation",
-    image: "/images/programs/bosch/bosch-1.png",
+    image: "/images/programs/bosch/bosch-1.webp",
     stats: "Industry Partnerships",
   },
   {
@@ -102,7 +102,7 @@ const programs = [
       "Helping grassroots innovators solve community problems with technology through infrastructural, financial, and learning support for lasting impact.",
     icon: Sprout,
     href: "/programs/cif",
-    image: "/images/programs/cif/cif-arpit-maurya.jpg",
+    image: "/images/programs/cif/cif-arpit-maurya.webp",
     stats: "Community Innovation",
   },
 ];
@@ -191,9 +191,9 @@ const allPartners = [
   "/images/partners/industry/bpcl.png",
   "/images/partners/industry/icici-bank.svg",
   // Academic partners
-  "/images/partners/academic/aavishkaar-foundation.png",
+  "/images/partners/academic/aavishkaar-foundation.webp",
   "/images/partners/academic/govt-girls-college.png",
-  "/images/partners/academic/mrk-college.png",
+  "/images/partners/academic/mrk-college.webp",
   "/images/partners/academic/dhamlawas.jpg",
   "/images/partners/academic/lisana.jpg",
   "/images/partners/academic/manesar.png",
@@ -204,19 +204,19 @@ const events = [
     title: "Foundation Programme for Aspiring Entrepreneurs",
     description:
       "12-week pre-incubation programme empowering early-stage student innovators from Government Polytechnic Colleges in Haryana.",
-    image: "/images/events/fpae.jpg",
+    image: "/images/events/fpae.webp",
   },
   {
     title: "HackBMU Hackathon",
     description:
       "24-hour innovation marathon bringing together student teams to develop tech-driven solutions under 'Disrupt the Norm.'",
-    image: "/images/events/hackathon.jpg",
+    image: "/images/events/hackathon.webp",
   },
   {
     title: "HULT Prize",
     description:
       "Social entrepreneurship competition encouraging students to address critical global issues aligned with the UN SDGs.",
-    image: "/images/events/hult-prize.jpg",
+    image: "/images/events/hult-prize.webp",
   },
 ];
 
@@ -231,13 +231,13 @@ const fadeUp = {
 
 const bannerSlides: BannerSlide[] = [
   {
-    image: "/images/banners/genesis-eir-banner.jpg",
+    image: "/images/banners/genesis-eir-banner.webp",
     alt: "GENESIS-EIR — Gen-Next Support for Innovative Startups · Startup Gateway, Your Pathway to Innovation",
     bg: "#2e545e",
     position: "top",
   },
   {
-    image: "/images/banners/mera-business-banner.jpg",
+    image: "/images/banners/mera-business-banner.webp",
     alt: "Mera Business — मेरा बिज़नेस · In collaboration with ACIC-BMU Foundation, Propel, BML Munjal University, Raman Kant Munjal Foundation & Enactus",
     bg: "#9de6f8",
     position: "center",
@@ -419,11 +419,11 @@ export default function HomePage() {
             <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-4">
-                  <div className="rounded-2xl overflow-hidden"><Image src="/images/programs/mera-business/dsc_0098.jpg" alt="ACIC-BMU program participants" width={300} height={400} className="w-full h-36 sm:h-56 object-cover object-center" /></div>
-                  <div className="rounded-2xl overflow-hidden"><Image src="/images/programs/yuva/fpae-1.jpg" alt="Yuva Udyami program" width={300} height={250} className="w-full h-28 sm:h-44 object-cover object-center" /></div>
+                  <div className="rounded-2xl overflow-hidden"><Image src="/images/programs/mera-business/dsc_0098.webp" alt="ACIC-BMU program participants" width={300} height={400} className="w-full h-36 sm:h-56 object-cover object-center" /></div>
+                  <div className="rounded-2xl overflow-hidden"><Image src="/images/programs/yuva/fpae-1.webp" alt="Yuva Udyami program" width={300} height={250} className="w-full h-28 sm:h-44 object-cover object-center" /></div>
                 </div>
                 <div className="space-y-4 pt-4 sm:pt-8">
-                  <div className="rounded-2xl overflow-hidden"><Image src="/images/programs/bosch/bosch-1.png" alt="BOSCH-BMU Innovation Challenge" width={300} height={250} className="w-full h-28 sm:h-44 object-cover object-center" /></div>
+                  <div className="rounded-2xl overflow-hidden"><Image src="/images/programs/bosch/bosch-1.webp" alt="BOSCH-BMU Innovation Challenge" width={300} height={250} className="w-full h-28 sm:h-44 object-cover object-center" /></div>
                   <div className="rounded-2xl overflow-hidden"><Image src="/images/programs/udaan.webp" alt="Innovators at an ACIC-BMU program" width={300} height={400} className="w-full h-36 sm:h-56 object-cover object-center" /></div>
                 </div>
               </div>

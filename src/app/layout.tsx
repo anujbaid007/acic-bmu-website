@@ -10,6 +10,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  // Change to https://acic-bmu.in when that domain points here, and drop the noindex rule in public/_headers.
+  metadataBase: new URL("https://acic-bmu.pages.dev"),
   title: "ACIC-BMU Foundation | Innovating Ideas, Transforming Ventures",
   description:
     "ACIC-BMU Foundation promotes innovation and entrepreneurship through incubation, mentorship, and community programmes. Set up by BML Munjal University with support from Atal Innovation Mission, NITI Aayog.",
