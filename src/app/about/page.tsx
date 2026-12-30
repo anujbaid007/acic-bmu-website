@@ -271,7 +271,7 @@ export default function AboutPage() {
             >
               <div className="rounded-2xl overflow-hidden shadow-lg bg-white border border-border/50 flex items-center justify-center h-[240px] lg:h-[340px] p-8 lg:p-12">
                 <Image
-                  src="/images/logos/niti-aayog.png"
+                  src="/images/logos/niti-aim.webp"
                   alt="Supported by NITI Aayog and Atal Innovation Mission"
                   width={674}
                   height={288}

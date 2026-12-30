@@ -168,7 +168,7 @@ export default function Navbar() {
               {/* Supported by NITI Aayog & Atal Innovation Mission */}
               <div className="flex items-center border-r border-border/50 pr-2.5 sm:pr-3">
                 <Image
-                  src="/images/logos/niti-aayog.png"
+                  src="/images/logos/niti-aim.webp"
                   alt="Supported by NITI Aayog and Atal Innovation Mission"
                   width={674}
                   height={288}
@@ -186,6 +186,8 @@ export default function Navbar() {
               </Button>
 
               <motion.button
+                aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
+                aria-expanded={isMobileMenuOpen}
                 className="lg:hidden p-2 rounded-full hover:bg-primary/5 transition-colors"
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                 whileTap={{ scale: 0.9 }}

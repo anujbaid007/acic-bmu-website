@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import { siteUrl } from "@/data/site";
 
 const inter = Inter({
   variable: "--font-geist-sans",
@@ -10,9 +11,11 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  // Change to https://acic-bmu.in when that domain points here, and drop the noindex rule in public/_headers.
-  metadataBase: new URL("https://acic-bmu.anuj-sites.workers.dev"),
-  title: "ACIC-BMU Foundation | Innovating Ideas, Transforming Ventures",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: "ACIC-BMU Foundation | Innovating Ideas, Transforming Ventures",
+    template: "%s | ACIC-BMU Foundation",
+  },
   description:
     "ACIC-BMU Foundation promotes innovation and entrepreneurship through incubation, mentorship, and community programmes. Set up by BML Munjal University with support from Atal Innovation Mission, NITI Aayog.",
   keywords: [

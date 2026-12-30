@@ -185,7 +185,7 @@ export default function StartupsPage() {
                         href={startup.website}
                         target="_blank"
                         rel="noopener noreferrer"
-                        aria-label={`Visit ${startup.name} website (opens in a new tab)`}
+                        aria-label={`Visit website of ${startup.name} (opens in a new tab)`}
                         className="mt-auto pt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary hover:text-primary-dark transition-colors"
                       >
                         Visit website <ArrowUpRight className="w-4 h-4" />

@@ -130,3 +130,6 @@ Sources: `Website Changes.docx`, `Website content 17 11.docx`, `ACIC_BMU_Startup
 - **Pictures:** 22 heavy files turned into smaller webp files; `public/` went from 31 MB to about 17 MB.
 - **Partner strip (homepage):** logos trimmed, cleaned and balanced on white cards, larger, and the strip moves slower. Data in `src/data/partners.ts`, pictures in `public/images/partners/strip/`. Client to confirm: the file named "Wivitan Solution" shows the Zauba Corp logo, and Campus Fund's file is not a proper logo.
 - **Facility and event pictures:** captions, titles and number strips that were printed on the pictures (and got cut off) were cropped out and set as real text: `src/data/facilities.ts`, `src/components/ui/EventStats.tsx`. Wrong gallery labels corrected. The facility originals are only about 300 px wide; better photos needed from the client.
+- **Partner strip fix:** it moved by a share of the screen width instead of its own width, so only the first few logos were ever seen. Now all 45 pass.
+- **Audit:** own title and description per page, sitemap and robots, menu button label, lighter pictures, unused files removed. Site address lives in `src/data/site.ts`.
+- **Contact form:** it used to do nothing. It now opens the visitor's email app with the message ready for acic@bmu.edu.in. Sending straight from the page needs a mail service.

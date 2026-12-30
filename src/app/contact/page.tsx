@@ -48,6 +48,16 @@ const socialLinks = [
 const inputClass =
   "w-full px-4 py-2.5 rounded-xl border border-gray-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-colors";
 
+// The site is static, so the form hands the message to the visitor's own email app.
+function openEmail(e: React.FormEvent<HTMLFormElement>) {
+  e.preventDefault();
+  const f = new FormData(e.currentTarget);
+  const v = (k: string) => String(f.get(k) ?? "").trim();
+  const body = [v("message"), "", v("name"), v("email"), v("phone")].join("\r\n").trim();
+  const subject = v("subject") || `Website enquiry from ${v("name")}`;
+  window.location.href = `mailto:acic@bmu.edu.in?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
 export default function ContactPage() {
   return (
     <>
@@ -95,7 +105,7 @@ export default function ContactPage() {
               <p className="text-sm text-text-muted mt-1 mb-5">
                 We&apos;ll get back to you as soon as we can.
               </p>
-              <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
+              <form className="space-y-4" onSubmit={openEmail}>
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div>
                     <label
@@ -106,6 +116,8 @@ export default function ContactPage() {
                     </label>
                     <input
                       id="name"
+                      name="name"
+                      required
                       type="text"
                       placeholder="Your full name"
                       className={inputClass}
@@ -120,6 +132,7 @@ export default function ContactPage() {
                     </label>
                     <input
                       id="email"
+                      name="email"
                       type="email"
                       placeholder="you@example.com"
                       className={inputClass}
@@ -136,6 +149,7 @@ export default function ContactPage() {
                     </label>
                     <input
                       id="phone"
+                      name="phone"
                       type="tel"
                       placeholder="+91 XXXXXXXXXX"
                       className={inputClass}
@@ -150,6 +164,7 @@ export default function ContactPage() {
                     </label>
                     <input
                       id="subject"
+                      name="subject"
                       type="text"
                       placeholder="What's this about?"
                       className={inputClass}
@@ -165,6 +180,8 @@ export default function ContactPage() {
                   </label>
                   <textarea
                     id="message"
+                    name="message"
+                    required
                     rows={4}
                     placeholder="Tell us more..."
                     className={`${inputClass} resize-none`}
@@ -179,6 +196,9 @@ export default function ContactPage() {
                   <Send className="w-4 h-4" />
                   Send Message
                 </motion.button>
+                <p className="text-xs text-text-muted">
+                  This opens your email app with the message ready to send to acic@bmu.edu.in.
+                </p>
               </form>
             </motion.div>
 

@@ -94,12 +94,18 @@ body {
 }
 
 .animate-scroll-left {
-  animation: scroll-left 42s linear infinite;
+  animation: scroll-left 80s linear infinite;
 }
 
 @media (min-width: 768px) {
   .animate-scroll-left {
-    animation: scroll-left 52s linear infinite;
+    animation: scroll-left 95s linear infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-scroll-left {
+    animation-duration: 240s;
   }
 }
 
