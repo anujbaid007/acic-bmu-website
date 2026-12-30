@@ -128,3 +128,4 @@ Sources: `Website Changes.docx`, `Website content 17 11.docx`, `ACIC_BMU_Startup
 - **Hosting:** the site is now a static export on Cloudflare Workers (`acic-bmu`, account anuj.aecpl, https://acic-bmu.anuj-sites.workers.dev), because the old Vercel project was disabled. Release from the project folder: `npm run build && bash ~/Desktop/Projects/MASTER/scripts/cf.sh deploy`.
 - **When acic-bmu.in moves here:** change `metadataBase` in `src/app/layout.tsx`; the test address stays noindex (`public/_headers`).
 - **Pictures:** 22 heavy files turned into smaller webp files; `public/` went from 31 MB to about 17 MB.
+- **Partner strip (homepage):** logos trimmed, cleaned and balanced on white cards, larger, and the strip moves slower. Data in `src/data/partners.ts`, pictures in `public/images/partners/strip/`. Client to confirm: the file named "Wivitan Solution" shows the Zauba Corp logo, and Campus Fund's file is not a proper logo.

@@ -94,12 +94,12 @@ body {
 }
 
 .animate-scroll-left {
-  animation: scroll-left 10s linear infinite;
+  animation: scroll-left 100s linear infinite;
 }
 
 @media (min-width: 768px) {
   .animate-scroll-left {
-    animation: scroll-left 20s linear infinite;
+    animation: scroll-left 120s linear infinite;
   }
 }
 
